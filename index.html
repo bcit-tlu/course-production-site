@@ -17,14 +17,14 @@
         <![endif]-->
         <!-- Plausible Analytics -->
         <script>
-            // Configure Plausible before script loads
-            window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) };
-            window.plausible.o = { 
-                captureOnLocalhost: false,
-                autoCapturePageviews: true
-            };
+            window.plausible =
+                window.plausible ||
+                function () {
+                    (window.plausible.q = window.plausible.q || []).push(arguments);
+                };
+            window.plausible.o = { captureOnLocalhost: false, autoCapturePageviews: true };
+            window.ltcDomain = { eventDomain: "course-production.ltc.bcit.ca" };
         </script>
-        <script defer src="https://common.ltc.bcit.ca/js/utils.js"></script>
     </head>
 
     <body>
@@ -90,7 +90,6 @@
                 <p>The Production Board shows all the projects currently in production. Projects are split up into tasks/modules and each task moves through a series of queues within the course production process – e.g. the Estimating Queue, Building Queue, and Quality Assurance (QA) Queue. Generally the tasks are developed in the order received although time sensitive projects can be prioritized.</p>
                 <p>The Production Board is located on the second floor of the Learning and Teaching Centre (LTC). It is a visual representation of all the tasks that are in our estimation, build, quality assurance (QA), and urgent queues as well as any courses that are on our radar for future production.</p>
             </section> -->
-
         </div>
         <!-- /container -->
         <footer class="footer">
